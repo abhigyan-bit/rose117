@@ -46,7 +46,6 @@ export const LANGUAGES: LanguageEntry[] = [
   { id: 33, name: 'Esperanto', phrase: 'Mi amas vin', fontFamily: SERIF },
   { id: 34, name: 'Sanskrit', phrase: 'अहं त्वयि स्निह्यामि', fontFamily: '"Noto Sans Devanagari", "Nirmala UI", sans-serif' },
   { id: 35, name: 'Nepali', phrase: 'म तिमीलाई माया गर्छु', fontFamily: '"Noto Sans Devanagari", "Nirmala UI", sans-serif' },
-  { id: 36, name: 'Tamil', phrase: 'நான் உன்னை காதலிக்கிறேன்', fontFamily: '"Noto Sans Tamil", "Nirmala UI", sans-serif' },
   { id: 37, name: 'Telugu', phrase: 'నేను నిన్ను ప్రేమిస్తున్నాను', fontFamily: '"Noto Sans Telugu", "Nirmala UI", sans-serif' },
   { id: 38, name: 'Malayalam', phrase: 'ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു', fontFamily: '"Noto Sans Malayalam", "Nirmala UI", sans-serif' },
   { id: 39, name: 'Kannada', phrase: 'ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ', fontFamily: '"Noto Sans Kannada", "Nirmala UI", sans-serif' },
