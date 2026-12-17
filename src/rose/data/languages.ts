@@ -10,7 +10,6 @@ const SERIF = '"Noto Serif", "Cormorant Garamond", Georgia, serif';
 const SANS = '"Noto Sans", "Segoe UI", system-ui, sans-serif';
 
 export const LANGUAGES: LanguageEntry[] = [
-  // 1–70: Core & Prompt-Specified Languages
   { id: 1, name: 'English', phrase: 'I Love You', fontFamily: SERIF },
   { id: 2, name: 'Hindi', phrase: 'मैं तुमसे प्यार करता हूँ', fontFamily: '"Noto Sans Devanagari", "Nirmala UI", sans-serif' },
   { id: 3, name: 'Bengali', phrase: 'আমি তোমাকে ভালোবাসি', fontFamily: '"Noto Sans Bengali", "Vrinda", sans-serif' },
@@ -81,7 +80,6 @@ export const LANGUAGES: LanguageEntry[] = [
   { id: 69, name: 'Quechua', phrase: 'Kuyayki', fontFamily: SANS },
   { id: 70, name: 'Haitian Creole', phrase: 'Mwen renmen ou', fontFamily: SANS },
 
-  // 71–117: 47 Additional Authentic World Languages (Total = 117)
   { id: 71, name: 'Chinese (Traditional)', phrase: '我愛你', fontFamily: '"Noto Sans TC", "Microsoft JhengHei", sans-serif' },
   { id: 72, name: 'Cantonese', phrase: '我鍾意你', fontFamily: '"Noto Sans TC", "Microsoft JhengHei", sans-serif' },
   { id: 73, name: 'Marathi', phrase: 'मी तुझ्यावर प्रेम करतो', fontFamily: '"Noto Sans Devanagari", "Nirmala UI", sans-serif' },
