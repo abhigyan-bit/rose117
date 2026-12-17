@@ -18,8 +18,8 @@ import { updateUI, buildLog } from "./ui.js";
 
 // ---------------------------------------------------------------- timeline
 // 0 → 20s    bud, stem, bloom, macro and orbit
-// 20 → 29.7  "read": the camera zooms onto real words on the petals, one language at a time
-// 29.7 → 35  pull back to the full rose, quote, hold
+// 20 → 80.2  "read": the camera zooms onto real words on the petals, 3 seconds per language
+// 80.2 → 86  pull back to the full rose, quote, hold
 // then (live page only) explore mode: orbit, zoom, search any language
 const SPOT_LANGS = [
   "English", "Hindi", "Bengali", "Korean", "Japanese",
@@ -28,10 +28,10 @@ const SPOT_LANGS = [
   "Hebrew", "Turkish", "Greek", "Dutch", "Polish",
 ];
 const SPOT_START = 20.2;
-const SPOT_DUR = 1.0;
+const SPOT_DUR = 3.0;
 const SPOT_END = SPOT_START + SPOT_LANGS.length * SPOT_DUR;
 const ROSE_END = 20.0; // rose animation is fully settled by here
-const DURATION = 46.0;
+const DURATION = 86.0;
 
 const QS = new URLSearchParams(location.search);
 const RENDER_MODE = QS.has("render");
