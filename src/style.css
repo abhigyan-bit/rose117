@@ -149,3 +149,144 @@ body:not(.full) .explore { top: 66px; }
 body.full .chips { left: 26px; right: auto; top: 26px; }
 body.exploring .chips { display: none; }
 @media (max-width: 760px) { body.full .explore { top: 70px; } }
+
+
+/* ---------- responsive live layout: phones + tablets ---------- */
+body.full #stage {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 320px;
+}
+body.full .viewport {
+  height: 100vh;
+  height: 100dvh;
+  touch-action: none;
+}
+#gl { touch-action: none; }
+
+@media (max-width: 700px) {
+  body.full .viewport {
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+
+  body.full .chips {
+    top: max(14px, env(safe-area-inset-top));
+    left: 12px;
+    right: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  body.full .chips span {
+    font-size: 9px;
+    padding: 4px 7px;
+  }
+
+  body.full .controls {
+    top: auto;
+    right: 12px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    left: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  body.full .controls button {
+    min-height: 42px;
+    padding: 9px 12px;
+    font-size: 11px;
+    background: rgba(12, 8, 12, 0.82);
+  }
+
+  body.full .explore {
+    top: max(58px, calc(env(safe-area-inset-top) + 48px));
+    left: 12px;
+    right: 12px;
+    width: auto;
+    max-width: none;
+  }
+  body.full .search input {
+    min-height: 46px;
+    font-size: 16px;
+  }
+  body.full .results {
+    max-height: min(42vh, 320px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: 4px;
+  }
+  body.full .results button {
+    min-height: 44px;
+    font-size: 13px;
+  }
+  body.full .results button em {
+    font-size: 13px;
+  }
+  body.full .hint {
+    font-size: 9px;
+    line-height: 1.5;
+    text-shadow: 0 1px 5px #000;
+  }
+
+  body.full .stats {
+    left: 16px;
+    bottom: max(76px, calc(env(safe-area-inset-bottom) + 66px));
+    gap: 14px;
+  }
+  body.full .stat { font-size: 18px; }
+  body.full .stat.big { font-size: 27px; }
+  body.full .stat small { font-size: 8px; }
+
+  body.full .spot {
+    right: 12px;
+    left: 12px;
+    bottom: max(126px, calc(env(safe-area-inset-bottom) + 116px));
+    max-width: none;
+    padding: 10px 13px;
+  }
+  body.full .spot-lang { font-size: 21px; }
+  body.full .spot-native { font-size: 15px; }
+  body.full .quote {
+    bottom: max(140px, calc(env(safe-area-inset-bottom) + 130px));
+    padding: 0 18px;
+    font-size: clamp(18px, 5vw, 24px);
+  }
+  body.full .track {
+    left: 16px;
+    right: 72px;
+    bottom: max(58px, calc(env(safe-area-inset-bottom) + 48px));
+  }
+  body.full .timer {
+    right: 16px;
+    bottom: max(51px, calc(env(safe-area-inset-bottom) + 41px));
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 380px) {
+  body.full .controls { gap: 4px; }
+  body.full .controls button {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+  body.full .chips span {
+    font-size: 8px;
+    padding: 3px 6px;
+  }
+  body.full .stats { left: 12px; gap: 10px; }
+  body.full .stat.big { font-size: 24px; }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  body.full .chips { top: 8px; left: 10px; right: auto; justify-content: flex-start; }
+  body.full .controls { left: auto; right: 10px; bottom: 10px; }
+  body.full .explore { top: 54px; left: 10px; width: min(340px, 48vw); }
+  body.full .stats { left: 12px; bottom: 12px; }
+  body.full .spot { left: auto; right: 12px; bottom: 64px; max-width: min(340px, 46vw); }
+  body.full .track { bottom: 12px; left: 180px; right: 80px; }
+  body.full .timer { bottom: 5px; }
+}
